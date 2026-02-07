@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Comment on Your Post</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 20px;
+        }
+        .header h1 {
+            color: #007bff;
+            margin: 0;
+        }
+        .content {
+            margin: 20px 0;
+        }
+        .content p {
+            margin: 15px 0;
+        }
+        .comment-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid #007bff;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .comment-author {
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>New Comment on Your Post</h1>
+        </div>
+
+        <div class="content">
+            <p>Hello {{postAuthorName}},</p>
+
+            <p><strong>{{commenterName}}</strong> commented on your post <strong>"{{postTitle}}"</strong></p>
+
+            <div class="comment-box">
+                <div class="comment-author">{{commenterName}} said:</div>
+                <p>{{commentContent}}</p>
+            </div>
+
+            <p>View the full discussion and reply:</p>
+
+            <div style="text-align: center;">
+                <a href="{{postUrl}}" class="button">View Post</a>
+            </div>
+
+            <p>Thanks for engaging with our community!</p>
+
+            <p>Best regards,<br>The Blog Platform Team</p>
+        </div>
+
+        <div class="footer">
+            <p>You received this email because someone commented on your post.</p>
+            <p>&copy; 2026 Blog Platform. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

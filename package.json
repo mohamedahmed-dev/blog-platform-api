@@ -1,0 +1,36 @@
+{
+  "name": "blog-platform-api",
+  "version": "1.0.0",
+  "description": "A comprehensive RESTful API for a blogging platform with authentication, social features, and third-party integrations",
+  "license": "ISC",
+  "author": "Mohamed Ahmed",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@imagekit/nodejs": "^7.3.0",
+    "axios": "^1.13.4",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.4",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "nodemailer": "^8.0.0",
+    "query-string": "^9.3.1",
+    "sanitize-html": "^2.17.0",
+    "underscore": "^1.13.7",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Reply to Your Comment</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #17a2b8;
+            padding-bottom: 20px;
+        }
+        .header h1 {
+            color: #17a2b8;
+            margin: 0;
+        }
+        .content {
+            margin: 20px 0;
+        }
+        .content p {
+            margin: 15px 0;
+        }
+        .comment-section {
+            margin: 25px 0;
+        }
+        .comment-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid #6c757d;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .comment-author {
+            font-weight: bold;
+            color: #6c757d;
+            margin-bottom: 10px;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+        .reply-box {
+            background-color: #e7f3ff;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #17a2b8;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .button:hover {
+            background-color: #138496;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>New Reply to Your Comment</h1>
+        </div>
+
+        <div class="content">
+            <p>Hello {{commentAuthorName}},</p>
+
+            <p><strong>{{replierName}}</strong> replied to your comment:</p>
+
+            <div class="comment-section">
+                <div class="comment-box">
+                    <div class="comment-author">Your comment:</div>
+                    <p>{{commentContent}}</p>
+                </div>
+
+                <div class="reply-box">
+                    <div class="comment-author">{{replierName}} replied:</div>
+                    <p>{{replyContent}}</p>
+                </div>
+            </div>
+
+            <p>View the full discussion and continue the conversation:</p>
+
+            <div style="text-align: center;">
+                <a href="{{postUrl}}" class="button">View Discussion</a>
+            </div>
+
+            <p>Thanks for being part of our community!</p>
+
+            <p>Best regards,<br>The Blog Platform Team</p>
+        </div>
+
+        <div class="footer">
+            <p>You received this email because someone replied to your comment.</p>
+            <p>&copy; 2026 Blog Platform. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
